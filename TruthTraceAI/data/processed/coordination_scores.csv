@@ -1,0 +1,5 @@
+agent_1,agent_2,matching_posts,mean_similarity,max_similarity,same_round_matches,coordination_score
+a07,a11,3,0.7363333333333334,0.793,1,67.5
+a02,a18,1,1.0,1.0,0,65.0
+a03,a10,1,1.0,1.0,0,65.0
+a10,a14,1,0.926,0.926,0,60.6

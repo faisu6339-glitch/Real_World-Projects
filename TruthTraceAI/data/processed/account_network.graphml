@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="same_round_matches" attr.type="long" />
+  <key id="d2" for="edge" attr.name="matching_posts" attr.type="long" />
+  <key id="d1" for="edge" attr.name="similarity" attr.type="double" />
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="a07" />
+    <node id="a11" />
+    <node id="a02" />
+    <node id="a18" />
+    <node id="a03" />
+    <node id="a10" />
+    <node id="a14" />
+    <edge source="a07" target="a11">
+      <data key="d0">67.5</data>
+      <data key="d1">0.7363333333333334</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+    </edge>
+    <edge source="a02" target="a18">
+      <data key="d0">65.0</data>
+      <data key="d1">1.0</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+    </edge>
+    <edge source="a03" target="a10">
+      <data key="d0">65.0</data>
+      <data key="d1">1.0</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+    </edge>
+    <edge source="a10" target="a14">
+      <data key="d0">60.6</data>
+      <data key="d1">0.926</data>
+      <data key="d2">1</data>
+      <data key="d3">0</data>
+    </edge>
+  </graph>
+</graphml>
